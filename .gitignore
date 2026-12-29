@@ -1,0 +1,29 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# C++ / build
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# secrets and local config
+.env
+*.key
+*.pem
+
+# benchmark output
+results/*.csv
